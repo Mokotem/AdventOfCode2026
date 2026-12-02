@@ -1,4 +1,5 @@
-﻿using System;
+﻿using AdventOfCode2026.Puzzles;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -8,7 +9,8 @@ public static class Program
 {
     private static readonly Puzzle[] puzzles = new Puzzle[]
     {
-        new Day1()
+        new Day1(),
+        new Day2()
     };
 
     public static void Main(string[] args)
