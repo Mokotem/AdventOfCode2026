@@ -10,12 +10,14 @@ public static class Program
     private static readonly Puzzle[] puzzles = new Puzzle[]
     {
         new Day1(),
-        new Day2()
+        new Day2(),
+        new Day3()
     };
 
     public static void Main(string[] args)
     {
         int day = DateTime.Now.Day;
+        day = 3;
         
         foreach(Puzzle p in puzzles)
         {
